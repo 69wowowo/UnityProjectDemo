@@ -1,0 +1,176 @@
+# ================
+# Unity 生成的文件
+# ================
+
+# 临时文件夹（核心！避免权限问题）
+/[Tt]emp/
+/obj/
+/[Ll]ibrary/
+/[Uu]ser[Ss]ettings/
+
+# 构建输出
+/[Bb]uild/
+/[Bb]uilds/
+/[Dd]eploy/
+/[Pp]ublish/
+
+# 日志和崩溃报告
+/[Ll]ogs/
+/ crashes/
+*.log
+*.tmp
+
+# Unity 特定缓存
+/[Aa]ssembly[ -][Ss]tore/
+/[Aa]nalytics/
+/[Aa]ssembly[ -][Rr]esolve/
+/[Pp]roject[Ss]ettings/ProjectVersion.txt   # 如果多人协作使用统一版本，可以忽略；否则建议跟踪
+/[Pp]roject[Ss]ettings/GraphicsSettings.asset   # 有时需要跟踪，取决于团队策略
+/[Pp]roject[Ss]ettings/InputManager.asset       # 同上
+
+# ================
+# IDE 和编辑器配置
+# ================
+.vs/
+.idea/
+*.csproj
+*.sln
+*.unityproj
+*.userprefs
+*.suo
+*.user
+*.pidb
+*.booproj
+*.swp
+*.tmp
+*.tmp.*
+
+# Visual Studio Code
+/.vscode/
+
+# Rider
+/.idea/
+*.sln.iml
+
+# ================
+# 版本控制元数据
+# ================
+*.unitypackage
+*.7z
+*.rar
+*.zip
+
+# ================
+# 操作系统生成文件
+# ================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.bak
+*.lnk
+
+# ================
+# 代码编译输出
+# ================
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.so
+*.dylib
+*.exp
+*.ilk
+*.lib
+*.obj
+*.o
+
+# ================
+# Unity 特定的额外文件
+# ================
+
+# 自动生成的 Asset 缓存
+/[Aa]ssets/[Aa]sset[Cc]ache/
+/[Aa]ssets/[Tt]emporary[Aa]ssembly[Cc]ache/
+/[Aa]ssets/External Tools/
+
+# Auto-generated C# 脚本
+/[Aa]ssets/__Generated/
+
+# Unity 自动生成的资源文件（一般不跟踪）
+*.asset
+*.unity
+*.prefab
+*.mat
+*.controller
+*.anim
+*.overrideController
+*.mask
+*.brush
+*.rendertexture
+*.lighting
+*.giparams
+*.flare
+*.physicsMaterial2D
+*.physicMaterial
+*.guiskin
+*.fontsettings
+*.mask
+*.brush
+*.terrainlayer
+*.mixer
+*.playable
+*.signal
+*.signalAsset
+*.scenetemplate
+
+# 但如果你的团队需要共享这些资源（通常需要），请谨慎忽略。
+# 以上列表是“可能不想跟踪”的类型，实际应根据项目需求保留部分。
+# 一般情况下，只忽略自动生成或缓存类文件，不要忽略以上资源文件。
+
+# ================
+# 第三方插件可能产生的文件
+# ================
+[Pp]ackages/
+[Pp]ackage [Cc]ache/
+[Pp]ackages-lock.json   # 推荐跟踪，确保依赖版本一致
+/Assets/Plugins/Android/libs/
+/Assets/Plugins/iOS/
+/Assets/StreamingAssets/   # 如果里面有重要数据，应该跟踪；按需
+
+# ================
+# 本地配置和临时文件（用户相关）
+# ================
+*.userprefs
+*.unityproj
+*.pidb
+*.booproj
+*.user
+*.suo
+*.sln.docstates
+
+# ================
+# 性能分析数据
+# ================
+*.pss
+*.psess
+*.sav
+*.wmv
+*.mp4
+
+# ================
+# 增量构建缓存
+# ================
+/[Pp]roject[Ss]ettings/[Ss]cenes/[0-9a-fA-F]*/
+/[Pp]roject[Ss]ettings/[Tt]exture[Ss]ettings/
+/[Pp]roject[Ss]ettings/[Pp]ackage[Mm]anager[Ss]ettings.asset
+
+# ================
+# 如果你使用 Git LFS，可以添加以下规则
+# 大型二进制文件建议 LFS，不要直接忽略
+# *.psd filter=lfs diff=lfs merge=lfs -text
+# *.fbx filter=lfs diff=lfs merge=lfs -text
+# *.unity filter=lfs diff=lfs merge=lfs -text
